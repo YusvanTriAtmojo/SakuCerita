@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">SakuCerita</string>
+
+    <!-- Home -->
+    <string name="hello">Hello!</string>
+    <string name="search_memo">Search memo...</string>
+    <string name="all">All</string>
+    <string name="add_memo">Add Memo</string>
+    <string name="no_memo">No memos yet</string>
+    <string name="home_subtitle">Save your activities and precious memories.</string>
+    <string name="search">Search</string>
+    <string name="clear_search">Clear search</string>
+    <string name="search_results">Search results</string>
+    <string name="memo_count">%1$d memos</string>
+    <string name="empty_memo_description">Start saving your memories and important moments here.</string>
+    <string name="memo_not_found">Memo not found</string>
+    <string name="try_another_keyword">Try using another keyword.</string>
+    <string name="empty_category_description">There are no memos in this category yet.</string>
+    <string name="memo_photo_description">Photo of %1$s</string>
+    <string name="no_photo">No photo</string>
+    <string name="detail_memo">Memo Details</string>
+    <string name="back">Back</string>
+    <string name="edit_memo">Edit memo</string>
+    <string name="delete_memo">Delete memo</string>
+    <string name="memo_content">Memo Content</string>
+    <string name="delete_memo_title">Delete Memo?</string>
+    <string name="delete_memo_confirmation">Are you sure you want to delete the memo "%1$s"? This action cannot be undone.</string>
+
+    <!-- Categories -->
+    <string name="category_general">General</string>
+    <string name="category_activity">Activity</string>
+    <string name="category_vacation">Vacation</string>
+    <string name="category_other">Others</string>
+
+    <!-- Memo Form -->
+    <string name="edit_memo_title">Edit Memo</string>
+    <string name="choose_memo_type">Choose memo type</string>
+    <string name="memo_title_label">Title</string>
+    <string name="enter_memo_title">Enter memo title</string>
+    <string name="write_memo_hint">Write your note here...</string>
+    <string name="memo_photo">Memo Photo</string>
+    <string name="choose_photo_gallery">Choose Photo from Gallery</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="saving">Saving...</string>
+    <string name="save_memo">Save Memo</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="save_memo_error">Failed to save memo: %1$s</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="memo_photo_preview">Memo photo preview</string>
+    <string name="remove_photo">Remove photo</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="tap_to_choose_photo">Tap to choose a photo from your gallery</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="memo_type">Memo Type</string>
+</resources>

@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">SakuCerita</string>
+
+    <!-- Beranda -->
+    <string name="hello">Halo!</string>
+    <string name="search_memo">Cari memo...</string>
+    <string name="all">Semua</string>
+    <string name="add_memo">Tambah Memo</string>
+    <string name="no_memo">Belum ada memo</string>
+    <string name="home_subtitle">Simpan kegiatan dan ingatan pentingmu.</string>
+    <string name="search">Cari</string>
+    <string name="clear_search">Hapus pencarian</string>
+    <string name="search_results">Hasil pencarian</string>
+    <string name="memo_count">%1$d memo</string>
+    <string name="empty_memo_description">Mulai simpan memori dan ingatan pentingmu di sini.</string>
+    <string name="memo_not_found">Memo tidak ditemukan</string>
+    <string name="try_another_keyword">Coba gunakan kata kunci lain.</string>
+    <string name="empty_category_description">Belum ada memo dalam kategori ini.</string>
+    <string name="memo_photo_description">Foto %1$s</string>
+    <string name="no_photo">Tidak ada foto</string>
+    <string name="detail_memo">Detail Memo</string>
+    <string name="back">Kembali</string>
+    <string name="edit_memo">Edit memo</string>
+    <string name="delete_memo">Hapus memo</string>
+    <string name="memo_content">Isi Memo</string>
+    <string name="delete_memo_title">Hapus Memo?</string>
+    <string name="delete_memo_confirmation">Apakah kamu yakin ingin menghapus memo "%1$s"?</string>
+
+    <!-- Kategori -->
+    <string name="category_general">Umum</string>
+    <string name="category_activity">Kegiatan</string>
+    <string name="category_vacation">Vacation</string>
+    <string name="category_other">Lainnya</string>
+
+    <!-- Form Memo -->
+    <string name="edit_memo_title">Edit Memo</string>
+    <string name="choose_memo_type">Pilih jenis memo</string>
+    <string name="memo_title_label">Judul</string>
+    <string name="enter_memo_title">Masukkan judul memo</string>
+    <string name="write_memo_hint">Tulis catatanmu di sini...</string>
+    <string name="memo_photo">Foto Memo</string>
+    <string name="choose_photo_gallery">Pilih Foto dari Galeri</string>
+    <string name="change_photo">Ganti Foto</string>
+    <string name="saving">Menyimpan...</string>
+    <string name="save_memo">Simpan Memo</string>
+    <string name="save_changes">Simpan Perubahan</string>
+    <string name="save_memo_error">Gagal menyimpan memo: %1$s</string>
+    <string name="unknown_error">Kesalahan tidak diketahui</string>
+    <string name="memo_photo_preview">Pratinjau foto memo</string>
+    <string name="remove_photo">Hapus foto</string>
+    <string name="add_photo">Tambahkan Foto</string>
+    <string name="tap_to_choose_photo">Ketuk untuk memilih foto dari galeri</string>
+    <string name="delete">Hapus</string>
+    <string name="cancel">Batal</string>
+    <string name="memo_type">Memo Type</string>
+</resources>
